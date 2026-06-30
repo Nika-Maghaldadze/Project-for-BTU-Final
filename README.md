@@ -45,10 +45,12 @@ modal, and save favorites — with a dark/light theme and Georgian/English UI.
 npm install
 ```
 
-### 2. Add your TMDB API key
+### 2. (Optional) Use your own TMDB API key
 
-Create a free account at [themoviedb.org](https://www.themoviedb.org/settings/api),
-copy `.env.example` to `.env`, and paste your key:
+The app ships with a shared demo key, so it works right after cloning — no setup
+needed. To use your own key, create a free account at
+[themoviedb.org](https://www.themoviedb.org/settings/api), copy `.env.example` to
+`.env`, and paste your key (this overrides the demo key):
 
 ```env
 VITE_TMDB_API_KEY=your_tmdb_api_key_here
